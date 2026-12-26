@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "kitti": {
+    "pilot": 100,
+    "split": {
+      "train": 1000,
+      "val": 250,
+      "test": 250
+    },
+    "drive_counts": {
+      "train": 67,
+      "val": 23,
+      "test": 17
+    },
+    "classes": [
+      "Car",
+      "Pedestrian",
+      "Cyclist"
+    ],
+    "model": "YOLO11n",
+    "epochs": 50,
+    "image_size": 640,
+    "batch": 8,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "save_period": 5,
+    "confidence": 0.25,
+    "nms_iou": 0.7,
+    "match_iou": 0.5,
+    "estimator": "median_all",
+    "minimum_points": 3,
+    "coordinate_frame": "rectified cam0, X right Y down Z forward"
+  },
+  "tum_vi": {
+    "sequence": "room4_512_16",
+    "camera_frames": 2227,
+    "imu_windows": 2226,
+    "method": "stereo VO and 15-state ESKF with relative-pose clones",
+    "reference": "evaluation only"
+  },
+  "replay": {
+    "kitti_frames": 250,
+    "display_point_limit": 3500,
+    "tum_vi_states": 2147,
+    "scope": "offline only"
+  }
+}

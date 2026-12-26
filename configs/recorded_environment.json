@@ -1,0 +1,16 @@
+{
+  "python": "3.13.18",
+  "gpu": "Tesla T4",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.0",
+  "pyyaml": "6.0.5",
+  "opencv": "4.14.0",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "open3d": "0.20.0",
+  "ultralytics": "8.4.253",
+  "plotly": "5.24.1",
+  "note": "Recorded in original Stage 01; Colab runtime may change. No automatic torch/CUDA replacement."
+}
