@@ -1,0 +1,749 @@
+{
+  "provenance": "Aggregate experimental outputs extracted from the executed notebook; no raw frames, labels, point clouds, reference tracks, or model weights.",
+  "kitti_pilot": {
+    "dataset": "KITTI Object Detection training subset",
+    "frames": 100,
+    "seed": 42,
+    "class_counts": {
+      "Van": 33,
+      "Car": 364,
+      "Truck": 10,
+      "Misc": 4,
+      "Cyclist": 16,
+      "Pedestrian": 60,
+      "Tram": 10
+    },
+    "min_points": 107890,
+    "max_points": 127214
+  },
+  "projection": {
+    "frames": 100,
+    "mean_visible_points": 19039.08,
+    "mean_visible_percent": 15.931154920989473,
+    "median_projection_ms": 23.965831000055005,
+    "max_consistency_residual_px": 1.1382885756177522e-12,
+    "mean_frame_shift_10cm_px": 6.358359562486059,
+    "true_reprojection_error": "NOT_MEASURED_NO_PIXEL_CORRESPONDENCES"
+  },
+  "voxel_sweep": {
+    "voxel_sizes_m": [
+      0.1,
+      0.2,
+      0.4,
+      0.8
+    ],
+    "results": [
+      {
+        "voxel_m": 0.0,
+        "mean_points": 119566.49,
+        "mean_reduction_percent": 0.0,
+        "median_voxel_ms": 0.0,
+        "mean_nn_m": 0.0,
+        "mean_frame_p95_m": 0.0,
+        "worst_frame_p95_m": 0.0,
+        "mean_image_count_ratio_percent": 100.0
+      },
+      {
+        "voxel_m": 0.1,
+        "mean_points": 57698.29,
+        "mean_reduction_percent": 51.70218018200129,
+        "median_voxel_ms": 36.25394000005144,
+        "mean_nn_m": 0.020409972281115824,
+        "mean_frame_p95_m": 0.04895708353908471,
+        "worst_frame_p95_m": 0.054924227634734,
+        "mean_image_count_ratio_percent": 62.92790012553417
+      },
+      {
+        "voxel_m": 0.2,
+        "mean_points": 31812.46,
+        "mean_reduction_percent": 73.33913292825605,
+        "median_voxel_ms": 19.361454999966554,
+        "mean_nn_m": 0.05376075823428991,
+        "mean_frame_p95_m": 0.10605570139184625,
+        "worst_frame_p95_m": 0.11210220919912943,
+        "mean_image_count_ratio_percent": 38.57735367955303
+      },
+      {
+        "voxel_m": 0.4,
+        "mean_points": 14863.89,
+        "mean_reduction_percent": 87.52307427976237,
+        "median_voxel_ms": 11.796329500043612,
+        "mean_nn_m": 0.12272905752892886,
+        "mean_frame_p95_m": 0.21926358906419818,
+        "worst_frame_p95_m": 0.22996077313554517,
+        "mean_image_count_ratio_percent": 19.54453072707923
+      },
+      {
+        "voxel_m": 0.8,
+        "mean_points": 6135.27,
+        "mean_reduction_percent": 94.84329135733351,
+        "median_voxel_ms": 8.460013499984598,
+        "mean_nn_m": 0.25609602249626995,
+        "mean_frame_p95_m": 0.4417828298618861,
+        "worst_frame_p95_m": 0.45739363930054155,
+        "mean_image_count_ratio_percent": 8.509167305903306
+      }
+    ],
+    "cleaning": "Remove nonfinite XYZ only; no ground removal or ROI crop",
+    "true_depth_error": "NOT_MEASURED"
+  },
+  "split": {
+    "sizes": {
+      "train": 1000,
+      "val": 250,
+      "test": 250
+    },
+    "drive_counts": {
+      "train": 67,
+      "val": 23,
+      "test": 17
+    },
+    "frame_overlap": false,
+    "drive_overlap": false,
+    "pilot_ids_excluded": 100,
+    "classes": [
+      "Car",
+      "Pedestrian",
+      "Cyclist"
+    ],
+    "class_counts": {
+      "train": {
+        "Car": 4567,
+        "Pedestrian": 442,
+        "Cyclist": 153
+      },
+      "val": {
+        "Car": 536,
+        "Pedestrian": 382,
+        "Cyclist": 56
+      },
+      "test": {
+        "Car": 671,
+        "Pedestrian": 79,
+        "Cyclist": 129
+      }
+    },
+    "evaluation_scope": "Three target classes; DontCare and other classes omitted from YOLO labels; not official KITTI AP"
+  },
+  "training_recovery": {
+    "gpu": "Tesla T4",
+    "ultralytics": "8.4.253",
+    "torch": "2.14.1+cu130",
+    "checkpoint_epoch": 1,
+    "resumed_from_epoch": 2,
+    "optimizer_restored": true,
+    "resumed_epochs": [
+      2,
+      3
+    ],
+    "test_used": false
+  },
+  "training": {
+    "epochs_completed": 50,
+    "peak_val_mAP50_95_epoch": 49,
+    "peak_val_metrics": {
+      "metrics/precision(B)": 0.60169,
+      "metrics/recall(B)": 0.54089,
+      "metrics/mAP50(B)": 0.53418,
+      "metrics/mAP50-95(B)": 0.30446
+    },
+    "last_val_metrics": {
+      "metrics/precision(B)": 0.55844,
+      "metrics/recall(B)": 0.54899,
+      "metrics/mAP50(B)": 0.53468,
+      "metrics/mAP50-95(B)": 0.30229
+    },
+    "test_used": false
+  },
+  "detection_test": {
+    "test_images": 250,
+    "gt_objects": 879,
+    "overall": {
+      "precision": 0.67665215398471,
+      "recall": 0.48911762569342837,
+      "mAP50": 0.5420558437991212,
+      "mAP50_95": 0.3465155556771175
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "Car",
+        "instances": 671,
+        "precision": 0.7656012762146267,
+        "recall": 0.8733233979135618,
+        "AP50": 0.8898017098085642,
+        "AP50_95": 0.6230338626633805
+      },
+      {
+        "class_id": 1,
+        "class_name": "Pedestrian",
+        "instances": 79,
+        "precision": 0.6281103847705959,
+        "recall": 0.4177215189873418,
+        "AP50": 0.4552604505520931,
+        "AP50_95": 0.3088871366388004
+      },
+      {
+        "class_id": 2,
+        "class_name": "Cyclist",
+        "instances": 129,
+        "precision": 0.6362448009689071,
+        "recall": 0.17630796017938163,
+        "AP50": 0.2811053710367064,
+        "AP50_95": 0.10762566772917168
+      }
+    ],
+    "fixed_threshold": {
+      "confidence": 0.25,
+      "matching_iou": 0.5,
+      "nms_iou": 0.7,
+      "per_class": [
+        {
+          "class_name": "Car",
+          "TP": 596,
+          "FP": 234,
+          "FN": 75,
+          "precision": 0.7180722891566265,
+          "recall": 0.8882265275707899,
+          "F1": 0.7941372418387741
+        },
+        {
+          "class_name": "Pedestrian",
+          "TP": 35,
+          "FP": 31,
+          "FN": 44,
+          "precision": 0.5303030303030303,
+          "recall": 0.4430379746835443,
+          "F1": 0.4827586206896552
+        },
+        {
+          "class_name": "Cyclist",
+          "TP": 27,
+          "FP": 14,
+          "FN": 102,
+          "precision": 0.6585365853658537,
+          "recall": 0.20930232558139536,
+          "F1": 0.3176470588235294
+        }
+      ]
+    },
+    "weights_sha256": "ea8f1ff534fd18406b519dce349bbb4193a84583d47ff7d2703827c64358b725",
+    "scope": "2D three-class evaluation; non-target and DontCare omitted; not official KITTI AP"
+  },
+  "localization_validation": {
+    "frames": 250,
+    "gt_objects": 974,
+    "selected_method": "median_all",
+    "test_used": false,
+    "methods": [
+      {
+        "method": "median_all",
+        "class_name": "All",
+        "detections": 1266,
+        "matched_2d": 719,
+        "gt_objects": 974,
+        "estimates": 1260,
+        "matched_estimates": 719,
+        "det_coverage_pct": 99.5260663507,
+        "matched_coverage_pct": 100.0,
+        "gt_localized_pct": 73.819301848,
+        "depth_mae_m": 1.2597668887,
+        "depth_rmse_m": 2.3332603443,
+        "depth_bias_m": -0.3561973243,
+        "distance_mae_m": 1.3135453166,
+        "position_mae_m": 1.4282542815,
+        "position_rmse_m": 2.4713639176,
+        "position_p90_m": 2.4060696962,
+        "median_estimate_ms": 0.1554789997
+      },
+      {
+        "method": "median_center",
+        "class_name": "All",
+        "detections": 1266,
+        "matched_2d": 719,
+        "gt_objects": 974,
+        "estimates": 1256,
+        "matched_estimates": 719,
+        "det_coverage_pct": 99.2101105845,
+        "matched_coverage_pct": 100.0,
+        "gt_localized_pct": 73.819301848,
+        "depth_mae_m": 1.3964806463,
+        "depth_rmse_m": 2.7440250873,
+        "depth_bias_m": -1.1315846376,
+        "distance_mae_m": 1.4534949931,
+        "position_mae_m": 1.5312918542,
+        "position_rmse_m": 2.8562760665,
+        "position_p90_m": 2.2117727276,
+        "median_estimate_ms": 0.2027250002
+      },
+      {
+        "method": "depth_cluster",
+        "class_name": "All",
+        "detections": 1266,
+        "matched_2d": 719,
+        "gt_objects": 974,
+        "estimates": 1255,
+        "matched_estimates": 719,
+        "det_coverage_pct": 99.131121643,
+        "matched_coverage_pct": 100.0,
+        "gt_localized_pct": 73.819301848,
+        "depth_mae_m": 1.9469829976,
+        "depth_rmse_m": 3.8293555244,
+        "depth_bias_m": -1.8434780546,
+        "distance_mae_m": 2.0276749104,
+        "position_mae_m": 2.103036353,
+        "position_rmse_m": 4.0096548926,
+        "position_p90_m": 5.2042399233,
+        "median_estimate_ms": 0.2808055001
+      }
+    ]
+  },
+  "localization_test": {
+    "split": "test",
+    "frames": 250,
+    "gt_objects": 879,
+    "selected_method": "median_all",
+    "primary_raw_metrics": [
+      {
+        "variant": "raw",
+        "class_name": "All",
+        "gt_objects": 879,
+        "detections": 937,
+        "matched_2d": 658,
+        "estimates": 917,
+        "matched_estimates": 657,
+        "detection_support_pct": 97.8655282818,
+        "gt_localized_pct": 74.7440273038,
+        "gt_within_1m_pct": 22.6393629124,
+        "gt_within_2m_pct": 58.9306029579,
+        "depth_mae_m": 1.833382647,
+        "depth_rmse_m": 3.0382943229,
+        "depth_bias_m": -0.6720257194,
+        "distance_mae_m": 1.8910641868,
+        "position_mae_m": 1.9984058415,
+        "position_rmse_m": 3.2262573755,
+        "position_p90_m": 3.8568017578
+      },
+      {
+        "variant": "raw",
+        "class_name": "Car",
+        "gt_objects": 671,
+        "detections": 830,
+        "matched_2d": 596,
+        "estimates": 810,
+        "matched_estimates": 595,
+        "detection_support_pct": 97.5903614458,
+        "gt_localized_pct": 88.6736214605,
+        "gt_within_1m_pct": 25.3353204173,
+        "gt_within_2m_pct": 71.087928465,
+        "depth_mae_m": 1.8617463486,
+        "depth_rmse_m": 3.1118868067,
+        "depth_bias_m": -0.903476508,
+        "distance_mae_m": 1.9058436822,
+        "position_mae_m": 2.0194781184,
+        "position_rmse_m": 3.291365058,
+        "position_p90_m": 3.677895666
+      },
+      {
+        "variant": "raw",
+        "class_name": "Pedestrian",
+        "gt_objects": 79,
+        "detections": 66,
+        "matched_2d": 35,
+        "estimates": 66,
+        "matched_estimates": 35,
+        "detection_support_pct": 100.0,
+        "gt_localized_pct": 44.3037974684,
+        "gt_within_1m_pct": 18.9873417722,
+        "gt_within_2m_pct": 30.3797468354,
+        "depth_mae_m": 1.526346809,
+        "depth_rmse_m": 2.1245299289,
+        "depth_bias_m": 1.5219460933,
+        "distance_mae_m": 1.6672705419,
+        "position_mae_m": 1.7048198169,
+        "position_rmse_m": 2.3115602271,
+        "position_p90_m": 3.978017555
+      },
+      {
+        "variant": "raw",
+        "class_name": "Cyclist",
+        "gt_objects": 129,
+        "detections": 41,
+        "matched_2d": 27,
+        "estimates": 41,
+        "matched_estimates": 27,
+        "detection_support_pct": 100.0,
+        "gt_localized_pct": 20.9302325581,
+        "gt_within_1m_pct": 10.8527131783,
+        "gt_within_2m_pct": 13.1782945736,
+        "depth_mae_m": 1.6063401251,
+        "depth_rmse_m": 2.3178711597,
+        "depth_bias_m": 1.5844263475,
+        "distance_mae_m": 1.8554707727,
+        "position_mae_m": 1.9146097712,
+        "position_rmse_m": 2.7610998857,
+        "position_p90_m": 4.4370094951
+      }
+    ],
+    "stress_metrics": [
+      {
+        "variant": "raw",
+        "class_name": "All",
+        "gt_objects": 879,
+        "detections": 937,
+        "matched_2d": 658,
+        "estimates": 917,
+        "matched_estimates": 657,
+        "detection_support_pct": 97.8655282818,
+        "gt_localized_pct": 74.7440273038,
+        "gt_within_1m_pct": 22.6393629124,
+        "gt_within_2m_pct": 58.9306029579,
+        "depth_mae_m": 1.833382647,
+        "depth_rmse_m": 3.0382943229,
+        "depth_bias_m": -0.6720257194,
+        "distance_mae_m": 1.8910641868,
+        "position_mae_m": 1.9984058415,
+        "position_rmse_m": 3.2262573755,
+        "position_p90_m": 3.8568017578
+      },
+      {
+        "variant": "voxel_0.10",
+        "class_name": "All",
+        "gt_objects": 879,
+        "detections": 937,
+        "matched_2d": 658,
+        "estimates": 917,
+        "matched_estimates": 657,
+        "detection_support_pct": 97.8655282818,
+        "gt_localized_pct": 74.7440273038,
+        "gt_within_1m_pct": 21.6154721274,
+        "gt_within_2m_pct": 55.0625711035,
+        "depth_mae_m": 2.0939842261,
+        "depth_rmse_m": 3.3775459061,
+        "depth_bias_m": -0.0623841077,
+        "distance_mae_m": 2.1931998714,
+        "position_mae_m": 2.3040038672,
+        "position_rmse_m": 3.6511108061,
+        "position_p90_m": 5.5143026586
+      },
+      {
+        "variant": "voxel_0.20",
+        "class_name": "All",
+        "gt_objects": 879,
+        "detections": 937,
+        "matched_2d": 658,
+        "estimates": 917,
+        "matched_estimates": 657,
+        "detection_support_pct": 97.8655282818,
+        "gt_localized_pct": 74.7440273038,
+        "gt_within_1m_pct": 20.5915813424,
+        "gt_within_2m_pct": 52.2184300341,
+        "depth_mae_m": 2.6187147125,
+        "depth_rmse_m": 4.4808473417,
+        "depth_bias_m": 0.897461931,
+        "distance_mae_m": 2.7875681673,
+        "position_mae_m": 2.9029689251,
+        "position_rmse_m": 4.8977843964,
+        "position_p90_m": 7.1466663562
+      },
+      {
+        "variant": "calib_x_plus_10cm",
+        "class_name": "All",
+        "gt_objects": 879,
+        "detections": 937,
+        "matched_2d": 658,
+        "estimates": 917,
+        "matched_estimates": 657,
+        "detection_support_pct": 97.8655282818,
+        "gt_localized_pct": 74.7440273038,
+        "gt_within_1m_pct": 21.6154721274,
+        "gt_within_2m_pct": 58.361774744,
+        "depth_mae_m": 1.8578622622,
+        "depth_rmse_m": 3.0957023561,
+        "depth_bias_m": -0.6270094998,
+        "distance_mae_m": 1.9339709628,
+        "position_mae_m": 2.0435486096,
+        "position_rmse_m": 3.3106201485,
+        "position_p90_m": 3.9820694304
+      }
+    ],
+    "test_tuning": false,
+    "scope": "3D center estimates conditional on 2D matched objects; stress tests do not change frozen policy",
+    "true_reprojection_error": "NOT_MEASURED_NO_PIXEL_CORRESPONDENCES"
+  },
+  "tum_sync": {
+    "sequence": "room4_512_16",
+    "camera_frames": 2227,
+    "imu_windows": 2226,
+    "reference_valid_pct": 97.5303098338572,
+    "baseline_m": 0.10108726432764314,
+    "p90_vertical_residual_px": 1.0,
+    "fraction_vertical_le_2px": 0.970752437296892,
+    "metric": "descriptor-match vertical difference; NOT true reprojection error"
+  },
+  "visual_tracking": {
+    "camera_frames": 2227,
+    "tracked_frames": 2215,
+    "untracked_frames": 10,
+    "segments": {
+      "0": 1132,
+      "1": 1085
+    },
+    "primary_coverage_pct": 50.8307139649753,
+    "no_loop_closure": true,
+    "quality_gate": false
+  },
+  "visual_recovery": {
+    "attempted_pairs": 121,
+    "cycle_passing_pairs": 0,
+    "bridge_accepted": false,
+    "reason": "No unambiguous multi-frame visual bridge met fixed gates",
+    "connected_coverage_pct": 50.8307139649753
+  },
+  "inertial_initialization": {
+    "fit_seconds": 4.000227175,
+    "holdout_seconds": 0.79992486,
+    "holdout_position_rmse_vs_visual_m": 0.08274892431161084,
+    "gap_duration_s": 0.5503114560000029
+  },
+  "eskf": {
+    "filter": "15-state right-local error-state EKF with relative-pose clones",
+    "reference_used_for_estimation": false,
+    "common_ATE_improved": false,
+    "evaluation": {
+      "common_eskf": {
+        "frames": 1012,
+        "ATE_m": {
+          "n": 1012,
+          "rmse": 0.7199537977905475,
+          "mean": 0.6126665427012711,
+          "median": 0.4998446384770338,
+          "p90": 1.2963102944968625,
+          "max": 1.6095487900586412
+        },
+        "RPE_1s_translation_m": {
+          "n": 926,
+          "rmse": 0.11532340159949495,
+          "mean": 0.08326274925703324,
+          "median": 0.050880909339568,
+          "p90": 0.21983678519020672,
+          "max": 0.4254396811965933
+        },
+        "RPE_1s_rotation_deg": {
+          "n": 926,
+          "rmse": 1.2903395990426036,
+          "mean": 1.0114428751720284,
+          "median": 0.6895332080781699,
+          "p90": 2.1350389805517906,
+          "max": 5.4793638964671345
+        }
+      },
+      "common_visual_only": {
+        "frames": 1012,
+        "ATE_m": {
+          "n": 1012,
+          "rmse": 0.6485483689849649,
+          "mean": 0.5501832148519883,
+          "median": 0.3997736571921632,
+          "p90": 1.073959468124798,
+          "max": 1.8348714084517161
+        },
+        "RPE_1s_translation_m": {
+          "n": 926,
+          "rmse": 0.11030058430324495,
+          "mean": 0.07763441631955391,
+          "median": 0.045670161851751406,
+          "p90": 0.1980830121905325,
+          "max": 0.44656622337567903
+        },
+        "RPE_1s_rotation_deg": {
+          "n": 926,
+          "rmse": 2.506759701635906,
+          "mean": 1.8936778355661121,
+          "median": 1.325627054036518,
+          "p90": 4.190126482625759,
+          "max": 8.789671666383319
+        }
+      },
+      "full_eskf_primary_alignment": {
+        "frames": 2091,
+        "ATE_m": {
+          "n": 2091,
+          "rmse": 0.8469731844528071,
+          "mean": 0.777813835485948,
+          "median": 0.7663698211193277,
+          "p90": 1.211962028193725,
+          "max": 1.6095487900586412
+        },
+        "RPE_1s_translation_m": {
+          "n": 1940,
+          "rmse": 0.10731215369211024,
+          "mean": 0.07892245805505502,
+          "median": 0.050935206191779894,
+          "p90": 0.19749705684065552,
+          "max": 0.4254396811965933
+        },
+        "RPE_1s_rotation_deg": {
+          "n": 1940,
+          "rmse": 1.1136511705678906,
+          "mean": 0.8735585843416289,
+          "median": 0.6226197981145498,
+          "p90": 1.8961387414204853,
+          "max": 5.4793638964671345
+        }
+      },
+      "second_segment_eskf_no_realign": {
+        "frames": 1069,
+        "ATE_m": {
+          "n": 1069,
+          "rmse": 0.9509105789890906,
+          "mean": 0.9326414328748522,
+          "median": 0.92685890635956,
+          "p90": 1.1947706563719473,
+          "max": 1.261208919100717
+        },
+        "RPE_1s_translation_m": {
+          "n": 983,
+          "rmse": 0.10090536165278594,
+          "mean": 0.07663440047889458,
+          "median": 0.05454288807881149,
+          "p90": 0.1642192017902132,
+          "max": 0.32479064185856515
+        },
+        "RPE_1s_rotation_deg": {
+          "n": 983,
+          "rmse": 0.9351014678872952,
+          "mean": 0.7596319649764856,
+          "median": 0.6046045086593334,
+          "p90": 1.4505118028610358,
+          "max": 3.6749447607139407
+        }
+      },
+      "gap_frames_eskf_no_realign": {
+        "frames": 10,
+        "ATE_m": {
+          "n": 10,
+          "rmse": 0.9397286709946078,
+          "mean": 0.9396497044213697,
+          "median": 0.9407664425962112,
+          "p90": 0.9544004399181119,
+          "max": 0.9566212748560528
+        },
+        "RPE_1s_translation_m": null,
+        "RPE_1s_rotation_deg": null
+      },
+      "gap_relative_pose": {
+        "translation_error_m": 0.029021035735212888,
+        "rotation_error_deg": 0.3820908827280769
+      },
+      "common_ATE_change_pct": 11.010039068842051,
+      "common_frame_count": 1012,
+      "full_evaluated_frames": 2091,
+      "eskf_output_coverage_pct": 100.0,
+      "visual_connected_coverage_pct": 48.974836905871385
+    }
+  },
+  "raw_sequence": {
+    "drive": "2011_09_30_drive_0027",
+    "sequence_frames": 250,
+    "duration_seconds": 25.883524864,
+    "max_camera_lidar_delta_ms": 1.901873,
+    "train_drive_overlap": false,
+    "val_drive_overlap": false,
+    "test_drive_overlap": false,
+    "pilot_drive_overlap": false,
+    "overlap_scope": "official object-training devkit mapping, exact drive identities only; not a guarantee against geographically similar scenes"
+  },
+  "sequence_inference": {
+    "summary": [
+      {
+        "class_name": "All",
+        "detections": 1597,
+        "localized": 1597,
+        "support_pct": 100.0
+      },
+      {
+        "class_name": "Car",
+        "detections": 1521,
+        "localized": 1521,
+        "support_pct": 100.0
+      },
+      {
+        "class_name": "Pedestrian",
+        "detections": 75,
+        "localized": 75,
+        "support_pct": 100.0
+      },
+      {
+        "class_name": "Cyclist",
+        "detections": 1,
+        "localized": 1,
+        "support_pct": 100.0
+      }
+    ],
+    "timing_summary_ms": {
+      "local_cloud_read_ms": {
+        "median": 0.8361690001947863,
+        "p95": 2.84517005015914
+      },
+      "preprocess_ms": {
+        "median": 0.9354701250003927,
+        "p95": 6.901791125073942
+      },
+      "inference_ms": {
+        "median": 2.116484749990377,
+        "p95": 2.6261770000246543
+      },
+      "postprocess_ms": {
+        "median": 0.36023024995301967,
+        "p95": 3.113155250048294
+      },
+      "batch_wall_per_image_ms": {
+        "median": 23.37044525006604,
+        "p95": 134.64923225001257
+      },
+      "projection_ms": {
+        "median": 25.430820499877882,
+        "p95": 89.29772260012213
+      },
+      "association_estimation_ms": {
+        "median": 10.893984499944054,
+        "p95": 24.891970050157397
+      },
+      "compute_component_sum_ms": {
+        "median": 40.248289187729824,
+        "p95": 183.4797503436096
+      },
+      "local_pipeline_allocated_ms": {
+        "median": 60.456643937016,
+        "p95": 257.7677898991168
+      }
+    },
+    "timing_scope": "batched YOLO timings and geometry; allocated batch wall includes local image loading and warmup; excludes Drive restore, display, encoding, and checkpoint I/O",
+    "ground_truth_used": false,
+    "real_time_live": false,
+    "full_3d_detection": false,
+    "tracking": false
+  },
+  "replay": {
+    "scene_frames": 250,
+    "motion_frames": 2147,
+    "scene_detections": 1597,
+    "scene_localized": 1597,
+    "motion_metrics": {
+      "common_eskf_ate_rmse_m": 0.7199537977905475,
+      "common_vo_ate_rmse_m": 0.6485483689849649,
+      "full_eskf_ate_rmse_m": 0.8469731844528071,
+      "common_reference_frames": 1012,
+      "full_reference_frames": 2091,
+      "gap_source_frames": 10,
+      "visual_connected_coverage_pct": 48.974836905871385,
+      "eskf_numerical_coverage_pct": 100.0,
+      "common_ate_change_pct": 11.010039068842051
+    },
+    "training_recomputed": false,
+    "yolo_inference_recomputed": false,
+    "filter_recomputed": false,
+    "scope": "Private offline recorded replay; not live deployment."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "stage_02": "PASS",
+  "stage_03": "NUMERICAL_CHECKS_PASS",
+  "stage_04": "CHECKS_PASS",
+  "stage_05A": "PASS",
+  "stage_05B": "PASS",
+  "stage_05C": "PASS",
+  "stage_05D": "PASS",
+  "stage_06A": "PASS",
+  "stage_06B": "CHECKS_PASS",
+  "stage_06C": "CHECKS_PASS",
+  "stage_06D": "CHECKS_PASS",
+  "stage_07A": "CHECKS_PASS",
+  "stage_07B": "CHECKS_PASS",
+  "stage_07C": "REVIEW_REQUIRED",
+  "stage_07C_recovery": "REVIEW_REQUIRED",
+  "stage_08A": "CHECKS_PASS",
+  "stage_08B": "CHECKS_PASS",
+  "stage_09A": "PASS",
+  "stage_09B": "CHECKS_PASS",
+  "stage_09C": "CHECKS_PASS",
+  "stage_09D": "CHECKS_PASS"
+}
