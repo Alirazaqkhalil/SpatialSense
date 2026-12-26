@@ -1,0 +1,322 @@
+{
+  "files": [
+    {
+      "bytes": 104,
+      "path": ".gitattributes",
+      "sha256": "2a92437bf2af3f7025f05292c382006583a0eb913b77d939693d2c507b908c8d",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 426,
+      "path": ".gitignore",
+      "sha256": "4ac398436710d379628e9e92f5ae6a58367df1a61c0d0854ff640e00dc818bc9",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 9737,
+      "path": "README.md",
+      "sha256": "7134a1d00d90cd1a871b85e94f3df6842be82c04fd902709a8c9acd09cae6480",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 375,
+      "path": "configs/README.md",
+      "sha256": "03904f8ad55b4473d0348c8a1e4ce64a754550782efc59fccdbae5c5b80688b3",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 974,
+      "path": "configs/experiment_summary.json",
+      "sha256": "379e156141e31b18191bb02fe57448dd9fc60593dbddc19e432653845c86e52b",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 417,
+      "path": "configs/recorded_environment.json",
+      "sha256": "f06a593e1087c7531d8a113c8a78bbe6129869189735e5bfb40ec5f12d7c08b6",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 3118,
+      "path": "docs/EXPERIMENTS.md",
+      "sha256": "245f6c33217ee3b71b2ddd6c88132c52d6620343481dc715a8af85afbacc7aba",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 1701,
+      "path": "docs/PROJECT_STATE.md",
+      "sha256": "ed157f9dfab3b2386ac1d85737aeea7b8388f55b19be9c036b450b2196154404",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 7526,
+      "path": "docs/REPRODUCE.md",
+      "sha256": "2299b7bb76037754fb78c52a4c97b3a50037726ed58a788230f90a74afc20b13",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 108408,
+      "path": "docs/aggregate_results.png",
+      "sha256": "9b97e1ef4c0deb50412ac14ba09f7ea91cf8320e69dba82a72f4dfbcb3b10d06",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 11224,
+      "path": "docs/source_provenance.json",
+      "sha256": "3c5c1ff94153ff8b2b9029660672ab8c58d86891c99fd3269ad707e25b16fe98",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 2404,
+      "path": "docs/style_review.json",
+      "sha256": "080c2ae5740ecd11295d3bb273faa94eeea4069d123aeb67523013219d40ca11",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 14424,
+      "path": "notebooks/SpatialSense_workflow.ipynb",
+      "sha256": "b1ff9ff9f02c48c1a88ebfd0258d36d5a208531c64cd251fda978c2c6dde81c5",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 232,
+      "path": "requirements-colab.txt",
+      "sha256": "8f34b831db9c5317d1de492455e62e4e4259f1b7b1b0549daa2bdb543c678714",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 360,
+      "path": "results/README.md",
+      "sha256": "805d61275a5d338f0399233567cafa6199c56ecee375ac4f815719b73375676f",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 22675,
+      "path": "results/metrics.json",
+      "sha256": "df63eac8c4548429341efaa3b0721df4f7a3232d6ecece286c313c71f2e16b8b",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 608,
+      "path": "results/recorded_stage_status.json",
+      "sha256": "1ed065ded4cb05d40e443fe402b972a75286121d8d0117869c81559e36da554d",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 3734,
+      "path": "scripts/01_colab_setup.py",
+      "sha256": "872d0c7bc567fd8b6592428ea15be9914e29f472176b2fbfcda1473d760a8831",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 9943,
+      "path": "scripts/02_kitti_sample_acquisition.py",
+      "sha256": "a11b37f4912ed39d2088a7907fbcfbcbbf1500a66b3cab6f4211a01d2ed15177",
+      "source": "uploaded notebook code cell 0 (stylistic review)"
+    },
+    {
+      "bytes": 8613,
+      "path": "scripts/03_kitti_calibration_projection.py",
+      "sha256": "8e06edca956db4479f2127c2eaee0c9b6d7d7be68587574a0b42ecc656f7246e",
+      "source": "uploaded notebook code cell 1 (stylistic review)"
+    },
+    {
+      "bytes": 8378,
+      "path": "scripts/04_kitti_point_cloud.py",
+      "sha256": "5c4fedeed312d9854dbcb07f4a7908bee8301314e69577b83c64e06c596491b2",
+      "source": "uploaded notebook code cell 2 (stylistic review)"
+    },
+    {
+      "bytes": 19147,
+      "path": "scripts/05A_yolo_dataset_preparation.py",
+      "sha256": "fa3f9128037ead1aceacde4162239c59d98c24067a05b083cb18d2749d34512c",
+      "source": "uploaded notebook code cell 3 (stylistic review)"
+    },
+    {
+      "bytes": 7368,
+      "path": "scripts/05B_yolo_recovery_probe.py",
+      "sha256": "392daf7f2efd2147733bb0059bf221edda7b80c8c5c9bc12961c5cf6e65f1651",
+      "source": "uploaded notebook code cell 4 (stylistic review)"
+    },
+    {
+      "bytes": 10383,
+      "path": "scripts/05C_yolo_training.py",
+      "sha256": "05cf820843fe9459b46906f82e1c5047efc7a4bffd4009c37092c508773c17d0",
+      "source": "uploaded notebook code cell 5 (stylistic review)"
+    },
+    {
+      "bytes": 12783,
+      "path": "scripts/05D_yolo_test_evaluation.py",
+      "sha256": "c5f618b67c9c3e194235b083d447dd792143022b7b8e862e4304b0f9fdb2e8ff",
+      "source": "uploaded notebook code cell 6 (stylistic review)"
+    },
+    {
+      "bytes": 14916,
+      "path": "scripts/06A_multisensor_data.py",
+      "sha256": "f1cf43aa90b70586f341b7d31df343699be67b76a1d177379d534c611bea9d83",
+      "source": "uploaded notebook code cell 7 (stylistic review)"
+    },
+    {
+      "bytes": 19169,
+      "path": "scripts/06B_rgb_lidar_association.py",
+      "sha256": "5914be5c3e1010f6d5f9540af32200bb4fe9214f60659b2cdb441d4c55028369",
+      "source": "uploaded notebook code cell 8 (stylistic review)"
+    },
+    {
+      "bytes": 22053,
+      "path": "scripts/06C_object_localization.py",
+      "sha256": "0cac938849e35b6130916c1405e27ac95927c561d404e4e519780e5974350bae",
+      "source": "uploaded notebook code cell 9 (stylistic review)"
+    },
+    {
+      "bytes": 25084,
+      "path": "scripts/06D_fusion_evaluation.py",
+      "sha256": "fc4bdc96b13708efd2993ae72aa161e3082fc5f888a162f9f99263cfe3ce722e",
+      "source": "uploaded notebook code cell 10 (stylistic review)"
+    },
+    {
+      "bytes": 17594,
+      "path": "scripts/07A_tum_vi_acquisition.py",
+      "sha256": "7e3b7c8e1fe205c7d9595a5056e49740283fed341100c688699be03246901e97",
+      "source": "colab launcher cell 11; actual file from Drive"
+    },
+    {
+      "bytes": 16922,
+      "path": "scripts/07B_tum_vi_synchronization.py",
+      "sha256": "0130ed8adeb043b1b0bee76153a286a9f4ffb2f7f0ebd5fd50d3517aa33fae67",
+      "source": "colab launcher cell 12; actual file from Drive"
+    },
+    {
+      "bytes": 19336,
+      "path": "scripts/07C_tum_vi_relocalization.py",
+      "sha256": "ea369c620b3846a50af0f40323fb2f0a4fd38e680477209daa365690b004578c",
+      "source": "colab launcher cell 14; actual file from Drive"
+    },
+    {
+      "bytes": 25236,
+      "path": "scripts/07C_tum_vi_stereo_vo.py",
+      "sha256": "2071f118a49f0b93189cbe79f5c83e963e35a5bd49058b344cf37eb8da3fe382",
+      "source": "colab launcher cell 13; actual file from Drive"
+    },
+    {
+      "bytes": 21342,
+      "path": "scripts/08A_tum_vi_inertial_initialization.py",
+      "sha256": "8254e2311bbe90ae31bdbdbd265996711ecf1e3c0da9d4c22568552ea7003fc6",
+      "source": "colab launcher cell 15; actual file from Drive"
+    },
+    {
+      "bytes": 30378,
+      "path": "scripts/08B_tum_vi_eskf.py",
+      "sha256": "71c97e90bb432be288c3b243155c77a20d09547737a561361ada4cc7ca4c3b35",
+      "source": "colab launcher cell 16; actual file from Drive"
+    },
+    {
+      "bytes": 27682,
+      "path": "scripts/09A_kitti_sequence_preparation.py",
+      "sha256": "b253da633a017e98aa13e4832f12dd62aaf79808fad1aa67caf07fd9dd0b1e0d",
+      "source": "colab launcher cell 18; actual file from Drive"
+    },
+    {
+      "bytes": 31160,
+      "path": "scripts/09B_kitti_dynamic_inference.py",
+      "sha256": "c081d58348a71e946664e429a9d9a4722b81c196e7bd04d6dcc8ec8e3105d0db",
+      "source": "colab launcher cell 21; actual file from Drive"
+    },
+    {
+      "bytes": 23469,
+      "path": "scripts/09C_tum_vi_trajectory_replay.py",
+      "sha256": "1cf7800d07426f8b06f2cdf9b2ffd08859068f7d4d5850d4a5a576736c7b6fe0",
+      "source": "colab launcher cell 24; actual file from Drive"
+    },
+    {
+      "bytes": 36613,
+      "path": "scripts/09D_spatialsense_interactive_dashboard.py",
+      "sha256": "40796f657d3357577ea68c9f7546895b5debf27cd744056d7496220e41da11f2",
+      "source": "colab launcher cell 26; actual file from Drive"
+    },
+    {
+      "bytes": 28,
+      "path": "spatialsense/__init__.py",
+      "sha256": "f8c635d4f11abb1b8a18a156164101eb7f82e64096de485fcdf142bda41a4cb4",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 28,
+      "path": "spatialsense/datasets/__init__.py",
+      "sha256": "f8c635d4f11abb1b8a18a156164101eb7f82e64096de485fcdf142bda41a4cb4",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 28,
+      "path": "spatialsense/evaluation/__init__.py",
+      "sha256": "f8c635d4f11abb1b8a18a156164101eb7f82e64096de485fcdf142bda41a4cb4",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 28,
+      "path": "spatialsense/fusion/__init__.py",
+      "sha256": "f8c635d4f11abb1b8a18a156164101eb7f82e64096de485fcdf142bda41a4cb4",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 2662,
+      "path": "spatialsense/fusion/localization_kernel.py",
+      "sha256": "7418abf0017a5c2fd1dcff29608cfcecfb1c5199aab27f5da64143e34e1a3f98",
+      "source": "prepared documentation / recovered notebook source"
+    },
+    {
+      "bytes": 28,
+      "path": "spatialsense/geometry/__init__.py",
+      "sha256": "f8c635d4f11abb1b8a18a156164101eb7f82e64096de485fcdf142bda41a4cb4",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 1202,
+      "path": "spatialsense/geometry/projection.py",
+      "sha256": "f0e632ae104050a16b3948f8f40e871d82d984355e4be40e4c25e421940d1a49",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 1332,
+      "path": "spatialsense/geometry/transforms.py",
+      "sha256": "9a0c31ca21a40e6bd7f304e5d413524f231edd59eb5e2319884a3ba45353cfe6",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 28,
+      "path": "spatialsense/perception/__init__.py",
+      "sha256": "f8c635d4f11abb1b8a18a156164101eb7f82e64096de485fcdf142bda41a4cb4",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 3100,
+      "path": "spatialsense/perception/train_yolo.py",
+      "sha256": "73b6b7d1897ea840cbc26ce32c96f6ff80df61d6d63438c88b88e71f6ba84fde",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 1951,
+      "path": "tests/test_geometry.py",
+      "sha256": "e222f113e654f515f4fdb7773f8672f6facd2e89bc215228aecf64cd6b4c6b8b",
+      "source": "explicitly allowlisted original project source or unit test"
+    },
+    {
+      "bytes": 2933,
+      "path": "tests/test_training_recovery.py",
+      "sha256": "d825a76717fde5905f577d115f6ef9534d403dd63eadf83767188ae1a15612a3",
+      "source": "explicitly allowlisted original project source or unit test"
+    }
+  ],
+  "full_retraining_or_fresh_run_performed": false,
+  "later_scripts_byte_identical": true,
+  "notebook_outputs_included": false,
+  "privacy_review": "allowlist + basic credential patterns; owner review still required",
+  "project": "SpatialSense",
+  "recovered_early_stages": 11,
+  "repository_published": false,
+  "reviewed_early_source": true,
+  "scope": "Source-only GitHub candidate; no dataset, weights, individual predictions, raw reference trajectories, or private replay artifacts.",
+  "style_review": "11 early stage files; tokens and syntax trees checked locally; no fresh end-to-end rerun",
+  "unit_tests_passed": 13,
+  "verified_late_stages": 10
+}

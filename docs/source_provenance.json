@@ -1,0 +1,191 @@
+{
+  "notebook_sha256": "943c0ebce3eda7a16498abd4c0773ac57ea2b1d69eca24ef9cf3dedbc129f1ca",
+  "recovered_cells": {
+    "scripts/02_kitti_sample_acquisition.py": {
+      "sha256": "a11b37f4912ed39d2088a7907fbcfbcbbf1500a66b3cab6f4211a01d2ed15177",
+      "source": "uploaded notebook code cell 0 (stylistic review)",
+      "stage": "02",
+      "original_sha256": "114fce2c575cfbe3f4d45483c7816c7b4702531d6ee6d99cbc32ad5682fd21f2",
+      "reviewed_sha256": "a11b37f4912ed39d2088a7907fbcfbcbbf1500a66b3cab6f4211a01d2ed15177",
+      "original_ast_sha256": "8947526c07108bf5bd64f41942d8d2295ba073d9129ad0bad4b835bb9fb785df",
+      "reviewed_ast_sha256": "8947526c07108bf5bd64f41942d8d2295ba073d9129ad0bad4b835bb9fb785df",
+      "original_lines": 425,
+      "reviewed_lines": 347,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/03_kitti_calibration_projection.py": {
+      "sha256": "8e06edca956db4479f2127c2eaee0c9b6d7d7be68587574a0b42ecc656f7246e",
+      "source": "uploaded notebook code cell 1 (stylistic review)",
+      "stage": "03",
+      "original_sha256": "832634ef70e405af00a2c86e898781424e507632d4338a8f9cc94541c414533e",
+      "reviewed_sha256": "8e06edca956db4479f2127c2eaee0c9b6d7d7be68587574a0b42ecc656f7246e",
+      "original_ast_sha256": "edcac4e8e12f0f9170bd76044a8dd36512cea48b7ab4a0f6192360d0de05501e",
+      "reviewed_ast_sha256": "edcac4e8e12f0f9170bd76044a8dd36512cea48b7ab4a0f6192360d0de05501e",
+      "original_lines": 480,
+      "reviewed_lines": 361,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/04_kitti_point_cloud.py": {
+      "sha256": "5c4fedeed312d9854dbcb07f4a7908bee8301314e69577b83c64e06c596491b2",
+      "source": "uploaded notebook code cell 2 (stylistic review)",
+      "stage": "04",
+      "original_sha256": "e49c733f2d8b84fb620b330d1405e8e83f4c208f7e2c2ace937e51b444d727d8",
+      "reviewed_sha256": "5c4fedeed312d9854dbcb07f4a7908bee8301314e69577b83c64e06c596491b2",
+      "original_ast_sha256": "49f26101b1a395d724c4c72505448420ea32773397f11058df9be85a4ee4d48b",
+      "reviewed_ast_sha256": "49f26101b1a395d724c4c72505448420ea32773397f11058df9be85a4ee4d48b",
+      "original_lines": 495,
+      "reviewed_lines": 363,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/05A_yolo_dataset_preparation.py": {
+      "sha256": "fa3f9128037ead1aceacde4162239c59d98c24067a05b083cb18d2749d34512c",
+      "source": "uploaded notebook code cell 3 (stylistic review)",
+      "stage": "05A",
+      "original_sha256": "3237cf4698d2a2913472756681bb34a8c0ae5a1bf1867621cc48987aedcff109",
+      "reviewed_sha256": "fa3f9128037ead1aceacde4162239c59d98c24067a05b083cb18d2749d34512c",
+      "original_ast_sha256": "586fab46d1c109955d7a741d6cf550f29928db4fa564577da6f96b6182d77895",
+      "reviewed_ast_sha256": "586fab46d1c109955d7a741d6cf550f29928db4fa564577da6f96b6182d77895",
+      "original_lines": 1098,
+      "reviewed_lines": 792,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/05B_yolo_recovery_probe.py": {
+      "sha256": "392daf7f2efd2147733bb0059bf221edda7b80c8c5c9bc12961c5cf6e65f1651",
+      "source": "uploaded notebook code cell 4 (stylistic review)",
+      "stage": "05B",
+      "original_sha256": "a1c874abc4ea0dd05a95bdca52260b0f06cc9b8c42b2d1a178049ed70c45f9bf",
+      "reviewed_sha256": "392daf7f2efd2147733bb0059bf221edda7b80c8c5c9bc12961c5cf6e65f1651",
+      "original_ast_sha256": "6b091a14f6d86e6f5570b13b6994b6ab7b6e0e2ce38b3c4d458bb84e96769da6",
+      "reviewed_ast_sha256": "6b091a14f6d86e6f5570b13b6994b6ab7b6e0e2ce38b3c4d458bb84e96769da6",
+      "original_lines": 460,
+      "reviewed_lines": 308,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/05C_yolo_training.py": {
+      "sha256": "05cf820843fe9459b46906f82e1c5047efc7a4bffd4009c37092c508773c17d0",
+      "source": "uploaded notebook code cell 5 (stylistic review)",
+      "stage": "05C",
+      "original_sha256": "f4aad9bba42623a69404953e18162a4b62712a093b004b7a5a78d2a8209cbefc",
+      "reviewed_sha256": "05cf820843fe9459b46906f82e1c5047efc7a4bffd4009c37092c508773c17d0",
+      "original_ast_sha256": "f0c37e7710daab393c54371c451336498c79e7b0f9412f783775377f69a9bcab",
+      "reviewed_ast_sha256": "f0c37e7710daab393c54371c451336498c79e7b0f9412f783775377f69a9bcab",
+      "original_lines": 726,
+      "reviewed_lines": 476,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/05D_yolo_test_evaluation.py": {
+      "sha256": "c5f618b67c9c3e194235b083d447dd792143022b7b8e862e4304b0f9fdb2e8ff",
+      "source": "uploaded notebook code cell 6 (stylistic review)",
+      "stage": "05D",
+      "original_sha256": "465ee9a2405765e26f73e9feb478581f5fa00bc09e0acc6c542f7a826d8edbc7",
+      "reviewed_sha256": "c5f618b67c9c3e194235b083d447dd792143022b7b8e862e4304b0f9fdb2e8ff",
+      "original_ast_sha256": "159a89702cf0c0a078867b37f6d6369c512d7ae0036d843cabb7f80eb84ab7d4",
+      "reviewed_ast_sha256": "159a89702cf0c0a078867b37f6d6369c512d7ae0036d843cabb7f80eb84ab7d4",
+      "original_lines": 930,
+      "reviewed_lines": 577,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/06A_multisensor_data.py": {
+      "sha256": "f1cf43aa90b70586f341b7d31df343699be67b76a1d177379d534c611bea9d83",
+      "source": "uploaded notebook code cell 7 (stylistic review)",
+      "stage": "06A",
+      "original_sha256": "3bfd2d88de8ee0d02a15516428aa72b71829ca332b150d81094aa432826b419a",
+      "reviewed_sha256": "f1cf43aa90b70586f341b7d31df343699be67b76a1d177379d534c611bea9d83",
+      "original_ast_sha256": "df6a599e2b270ea8e7527ecf2f2a03d0f0d5b3467bab720dc0ec98f6b3d67c94",
+      "reviewed_ast_sha256": "df6a599e2b270ea8e7527ecf2f2a03d0f0d5b3467bab720dc0ec98f6b3d67c94",
+      "original_lines": 960,
+      "reviewed_lines": 583,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/06B_rgb_lidar_association.py": {
+      "sha256": "5914be5c3e1010f6d5f9540af32200bb4fe9214f60659b2cdb441d4c55028369",
+      "source": "uploaded notebook code cell 8 (stylistic review)",
+      "stage": "06B",
+      "original_sha256": "2e9548624f84bf0821c83c1ff2418f580752e7f585abd7af5a530e799addfc35",
+      "reviewed_sha256": "5914be5c3e1010f6d5f9540af32200bb4fe9214f60659b2cdb441d4c55028369",
+      "original_ast_sha256": "df005e1c0a1e7c3d553524eb4589acfa41eee87987754327515384b99500d53d",
+      "reviewed_ast_sha256": "df005e1c0a1e7c3d553524eb4589acfa41eee87987754327515384b99500d53d",
+      "original_lines": 1067,
+      "reviewed_lines": 827,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/06C_object_localization.py": {
+      "sha256": "0cac938849e35b6130916c1405e27ac95927c561d404e4e519780e5974350bae",
+      "source": "uploaded notebook code cell 9 (stylistic review)",
+      "stage": "06C",
+      "original_sha256": "8dba155cdb9c9f796f9b88a684796506f7b77158e19ea1deba145044755d5c99",
+      "reviewed_sha256": "0cac938849e35b6130916c1405e27ac95927c561d404e4e519780e5974350bae",
+      "original_ast_sha256": "7a87baca243c9a31e3568e32b9ff852ad02d85ec1dbe7e186b185d6984734daf",
+      "reviewed_ast_sha256": "7a87baca243c9a31e3568e32b9ff852ad02d85ec1dbe7e186b185d6984734daf",
+      "original_lines": 1373,
+      "reviewed_lines": 1074,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    },
+    "scripts/06D_fusion_evaluation.py": {
+      "sha256": "fc4bdc96b13708efd2993ae72aa161e3082fc5f888a162f9f99263cfe3ce722e",
+      "source": "uploaded notebook code cell 10 (stylistic review)",
+      "stage": "06D",
+      "original_sha256": "bb77d416babb2d5c461d65a9a91cc58df1142eb2cbc4075fe8c5e2c197702687",
+      "reviewed_sha256": "fc4bdc96b13708efd2993ae72aa161e3082fc5f888a162f9f99263cfe3ce722e",
+      "original_ast_sha256": "3ab41f311e32c0fcfb0e6d52341c9f91f7d06823c6fca08219a847e14d270beb",
+      "reviewed_ast_sha256": "3ab41f311e32c0fcfb0e6d52341c9f91f7d06823c6fca08219a847e14d270beb",
+      "original_lines": 1560,
+      "reviewed_lines": 1190,
+      "review": "Whitespace and standalone comments only; executable tokens and AST equal before/after."
+    }
+  },
+  "expected_drive_scripts": {
+    "scripts/07A_tum_vi_acquisition.py": {
+      "sha256": "7e3b7c8e1fe205c7d9595a5056e49740283fed341100c688699be03246901e97",
+      "source": "colab launcher cell 11; actual file from Drive",
+      "stage": "07A"
+    },
+    "scripts/07B_tum_vi_synchronization.py": {
+      "sha256": "0130ed8adeb043b1b0bee76153a286a9f4ffb2f7f0ebd5fd50d3517aa33fae67",
+      "source": "colab launcher cell 12; actual file from Drive",
+      "stage": "07B"
+    },
+    "scripts/07C_tum_vi_stereo_vo.py": {
+      "sha256": "2071f118a49f0b93189cbe79f5c83e963e35a5bd49058b344cf37eb8da3fe382",
+      "source": "colab launcher cell 13; actual file from Drive",
+      "stage": "07C"
+    },
+    "scripts/07C_tum_vi_relocalization.py": {
+      "sha256": "ea369c620b3846a50af0f40323fb2f0a4fd38e680477209daa365690b004578c",
+      "source": "colab launcher cell 14; actual file from Drive",
+      "stage": "07C recovery"
+    },
+    "scripts/08A_tum_vi_inertial_initialization.py": {
+      "sha256": "8254e2311bbe90ae31bdbdbd265996711ecf1e3c0da9d4c22568552ea7003fc6",
+      "source": "colab launcher cell 15; actual file from Drive",
+      "stage": "08A"
+    },
+    "scripts/08B_tum_vi_eskf.py": {
+      "sha256": "71c97e90bb432be288c3b243155c77a20d09547737a561361ada4cc7ca4c3b35",
+      "source": "colab launcher cell 16; actual file from Drive",
+      "stage": "08B"
+    },
+    "scripts/09A_kitti_sequence_preparation.py": {
+      "sha256": "b253da633a017e98aa13e4832f12dd62aaf79808fad1aa67caf07fd9dd0b1e0d",
+      "source": "colab launcher cell 18; actual file from Drive",
+      "stage": "09A"
+    },
+    "scripts/09B_kitti_dynamic_inference.py": {
+      "sha256": "c081d58348a71e946664e429a9d9a4722b81c196e7bd04d6dcc8ec8e3105d0db",
+      "source": "colab launcher cell 21; actual file from Drive",
+      "stage": "09B"
+    },
+    "scripts/09C_tum_vi_trajectory_replay.py": {
+      "sha256": "1cf7800d07426f8b06f2cdf9b2ffd08859068f7d4d5850d4a5a576736c7b6fe0",
+      "source": "colab launcher cell 24; actual file from Drive",
+      "stage": "09C"
+    },
+    "scripts/09D_spatialsense_interactive_dashboard.py": {
+      "sha256": "40796f657d3357577ea68c9f7546895b5debf27cd744056d7496220e41da11f2",
+      "source": "colab launcher cell 26; actual file from Drive",
+      "stage": "09D"
+    }
+  },
+  "kernel_sha256": "7418abf0017a5c2fd1dcff29608cfcecfb1c5199aab27f5da64143e34e1a3f98",
+  "note": "Stage 01 is a new bootstrap. Early notebook cells have a whitespace/comment-only review; original notebook digests and reviewed file digests are retained. Later run-linked scripts and the frozen localization kernel are byte-identical, not restyled."
+}

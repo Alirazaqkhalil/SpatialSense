@@ -1,0 +1,85 @@
+{
+  "scope": "Early notebook stages only; no algorithm or executable token changes. Later original scripts and Drive data remain untouched.",
+  "files": [
+    {
+      "path": "scripts/02_kitti_sample_acquisition.py",
+      "original_lines": 425,
+      "reviewed_lines": 347,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/03_kitti_calibration_projection.py",
+      "original_lines": 480,
+      "reviewed_lines": 361,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/04_kitti_point_cloud.py",
+      "original_lines": 495,
+      "reviewed_lines": 363,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/05A_yolo_dataset_preparation.py",
+      "original_lines": 1098,
+      "reviewed_lines": 792,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/05B_yolo_recovery_probe.py",
+      "original_lines": 460,
+      "reviewed_lines": 308,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/05C_yolo_training.py",
+      "original_lines": 726,
+      "reviewed_lines": 476,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/05D_yolo_test_evaluation.py",
+      "original_lines": 930,
+      "reviewed_lines": 577,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/06A_multisensor_data.py",
+      "original_lines": 960,
+      "reviewed_lines": 583,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/06B_rgb_lidar_association.py",
+      "original_lines": 1067,
+      "reviewed_lines": 827,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/06C_object_localization.py",
+      "original_lines": 1373,
+      "reviewed_lines": 1074,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    },
+    {
+      "path": "scripts/06D_fusion_evaluation.py",
+      "original_lines": 1560,
+      "reviewed_lines": 1190,
+      "ast_equal": true,
+      "executable_tokens_equal": true
+    }
+  ],
+  "total_original_lines": 9574,
+  "total_reviewed_lines": 6898,
+  "runtime_regression_test": "Not run independently; original Drive results unchanged and Colab export runs unit tests."
+}
