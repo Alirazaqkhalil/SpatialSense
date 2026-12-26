@@ -1,0 +1,14 @@
+# Historical runtime reference, not a GPU lockfile.
+# Keep a compatible Colab torch + torchvision + CUDA stack.
+numpy
+scipy
+pandas
+matplotlib
+PyYAML
+opencv-python
+open3d==0.20.0
+ultralytics==8.4.253
+plotly
+Pillow
+requests
+remotezip

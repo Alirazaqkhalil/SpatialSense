@@ -1,0 +1,3 @@
+# Frozen scripts have byte-level checksums: do not change LF/CRLF on checkout.
+*.py -text
+*.ipynb -text
